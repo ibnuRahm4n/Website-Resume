@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Professional - Ibnu Rahman Hakim Sultan</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #0f172a; 
+            --secondary-blue: #2563eb; 
+            --accent-red: #0f172a; 
+            --sidebar-bg: #ffffff;
+            --main-bg: #f8fafc;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #cbd5e1;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .cv-wrapper {
+            max-width: 1000px;
+            background: var(--main-bg);
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.25);
+            border-radius: 12px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* --- SIDEBAR --- */
+        .sidebar {
+            background: var(--sidebar-bg);
+            padding: 40px 25px;
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .profile-frame {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin: 0 auto 30px;
+            border: 6px solid var(--accent-red);
+            padding: 4px;
+            background: white;
+            box-shadow: 0 10px 20px rgba(239, 68, 68, 0.3);
+            overflow: hidden;
+        }
+
+        .profile-frame img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .sidebar-header {
+            background: var(--primary-blue);
+            color: white;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .contact-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 12px;
+            color: var(--text-dark);
+        }
+
+        .contact-item i {
+            color: var(--secondary-blue);
+            width: 20px;
+        }
+
+        .sidebar-list {
+            list-style: none;
+            font-size: 12px;
+            color: var(--text-dark);
+            padding-left: 5px;
+        }
+
+        .sidebar-list li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        /* --- MAIN CONTENT --- */
+        .content-area { padding: 45px; }
+
+        .name-title {
+            color: var(--primary-blue);
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            border-bottom: 4px solid var(--secondary-blue);
+            display: inline-block;
+        }
+
+        .section-title-bar {
+            background: linear-gradient(90deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: 600;
+            margin: 30px 0 20px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-transform: uppercase;
+        }
+
+        .job-card {
+            border-left: 3px solid var(--accent-red);
+            padding-left: 20px;
+            margin-bottom: 30px;
+        }
+
+        .job-card h3 { font-size: 16px; color: var(--primary-blue); font-weight: 700; }
+        .job-card .comp { font-weight: 600; color: var(--secondary-blue); font-size: 13px; margin: 2px 0; }
+        .job-card .date { font-size: 11.5px; color: var(--text-light); margin-bottom: 8px; font-style: italic; }
+
+        .job-list { padding-left: 15px; font-size: 12.5px; line-height: 1.6; color: var(--text-dark); }
+        .job-list li { margin-bottom: 5px; }
+
+        /* --- SKILLS FOOTER --- */
+        .skills-section {
+            grid-column: span 2;
+            background: var(--primary-blue);
+            color: white;
+            padding: 45px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .skill-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 22px;
+            border-radius: 8px;
+            border-top: 4px solid var(--accent-red);
+            transition: 0.3s;
+        }
+
+        .skill-box:hover { background: rgba(255, 255, 255, 0.1); transform: translateY(-5px); }
+
+        .skill-box h4 {
+            color: var(--secondary-blue);
+            font-size: 14px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .skill-box ul { list-style: none; font-size: 11px; line-height: 1.7; }
+        .skill-box li { margin-bottom: 8px; position: relative; padding-left: 15px; }
+        .skill-box li::before { content: "•"; position: absolute; left: 0; color: var(--accent-red); font-weight: bold; }
+
+    </style>
+</head>
+<body>
+
+    <div class="cv-wrapper">
+        <aside class="sidebar">
+            <div class="profile-frame">
+                <img src="img/foto-1.jpeg" alt="Ibnu Rahman Hakim Sultan">
+            </div>
+
+            <div class="sidebar-header">KONTAK</div>
+            <div class="contact-item"><i class="fas fa-phone"></i> 0888-08153413</div>
+            <div class="contact-item"><i class="fas fa-envelope"></i> ibnurahman0909@gmail.com</div>
+            <div class="contact-item"><i class="fab fa-linkedin"></i> www.linkedin.com/in/ibnu-rahman-hakim-sultan</div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Kp.bali Tanggul, Desa SEGARA MAKMUR, Kecamatan Tarumajaya, Kab.Bekasi Jawa Barat</div>
+
+            <div class="sidebar-header" style="margin-top: 30px;">PENDIDIKAN</div>
+            <ul class="sidebar-list">
+                <li><strong>UBSI</strong><br>Teknik Informatika / Sistem Informasi</li>
+                <li><strong>MAN 4 Bekasi</strong><br>IPA</li>
+            </ul>
+
+            <div class="sidebar-header" style="margin-top: 30px;">SOFT SKILLS PROFESIONAL</div>
+            <ul class="sidebar-list">
+                <li>• Teliti dan detail-oriented</li>
+                <li>• Disiplin dan patuh terhadap SOP</li>
+                <li>• Bertanggung jawab dan konsisten</li>
+                <li>• Komunikasi lintas tim dan vendor</li>
+                <li>• Cepat belajar dan adaptif</li>
+            </ul>
+        </aside>
+
+        <main class="content-area">
+            <h1 class="name-title">IBNU RAHMAN HAKIM SULTAN</h1>
+
+            <div class="section-title-bar"><i class="fas fa-briefcase"></i> RIWAYAT KERJA</div>
+
+            <div class="job-card">
+                <h3>Staff Voice Communications</h3>
+                <p class="comp">PT. Jakarta International Container Terminal (JICT)</p>
+                <p class="date">Oktober 2025 – Desember 2025</p>
+                <ul class="job-list">
+                    <li>Mencatat dan mendokumentasikan laporan kerusakan CCTV di area pelabuhan dan gedung.</li>
+                    <li>Berkoordinasi dengan tim internal dan vendor terkait jadwal serta kebutuhan perbaikan.</li>
+                    <li>Terlibat dalam proses tender vendor Maintenance CCTV, termasuk evaluasi penawaran harga, spesifikasi teknis, dan kualitas layanan, serta memberikan rekomendasi vendor.</li>
+                    <li>Mengembangkan sistem pelaporan kerusakan CCTV dan JTRACSS berbasis web untuk mendukung kebutuhan departemen.</li>
+                </ul>
+            </div>
+
+            <div class="job-card">
+                <h3>Admin Produksi</h3>
+                <p class="comp">PT. Multirasa Nusantara (Yoshinoya)</p>
+                <p class="date">Oktober 2024 – Juli 2025</p>
+                <ul class="job-list">
+                    <li>Menginput dan mengelola laporan produksi harian secara terstruktur.</li>
+                    <li>Membuat surat rujukan perbaikan unit/barang yang mengalami kerusakan.</li>
+                    <li>Menginput pengajuan order bahan baku untuk kebutuhan produksi.</li>
+                    <li>Mengelola administrasi karyawan (cuti dan surat sakit).</li>
+                </ul>
+            </div>
+
+            <div class="job-card" style="margin-bottom: 0;">
+                <h3>Operator Produksi</h3>
+                <p class="comp">PT. Multirasa Nusantara (Yoshinoya)</p>
+                <p class="date">Januari 2022 – Oktober 2024</p>
+                <ul class="job-list">
+                    <li>Mengoperasikan mesin produksi seperti beef processing, breading, steamer, mixing bowl cutter, dan vacuum packaging.</li>
+                    <li>Menjalankan proses produksi sesuai target serta standar SOP, SAP, dan K3.</li>
+                    <li>Menjaga kualitas, kebersihan, dan keamanan proses produksi.</li>
+                    <li>Mengontrol penggunaan bahan baku serta melakukan pengemasan produk.</li>
+                    <li>MBekerja sama dengan tim dan melaporkan kendala produksi atau kerusakan mesin.</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer class="skills-section">
+            <h2 style="text-align: center; margin-bottom: 35px; letter-spacing: 2px; text-transform: uppercase;">KEAHLIAN</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h4>Teknologi Informasi & Sistem</h4>
+                    <ul>
+                        <li>Pengembangan sistem pelaporan internal berbasis web untuk meningkatkan efisiensi pencatatan dan pelaporan data.</li>
+                        <li>Dokumentasi sistem dan alur kerja aplikasi.</li>
+                        <li>Pengelolaan data berbasis database.</li>
+                        <li>Pemahaman proses bisnis dan sistem operasional.</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <h4>Administrasi & Operasional</h4>
+                    <ul>
+                        <li>Pengolahan & rekap laporan harian.</li>
+                        <li>Pengarsipan dokumen fisik dan digital.</li>
+                        <li>Administrasi karyawan.</li>
+                        <li>Data entry, validasi, dan penjagaan akurasi laporan sebagai dasar pengambilan keputusan operasional.</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <h4>Produksi & Manufaktur</h4>
+                    <ul>
+                        <li>Pemahaman SOP, SAP, dan K3 lingkungan manufaktur.</li>
+                        <li>Pengendalian penggunaan bahan baku produksi.</li>
+                        <li>Monitoring proses produksi berbasis target dan kualitas untuk memastikan pencapaian output dan efisiensi kerja.</li>
+                        <li>Mampu bekerja secara mandiri maupun dalam tim di lingkungan produksi.</li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
